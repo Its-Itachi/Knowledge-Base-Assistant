@@ -1,0 +1,151 @@
+# TechCorp Refund and Returns Policy
+Effective Date: January 1, 2026
+
+## 1. OVERVIEW
+
+TechCorp Solutions ("TechCorp," "we," "us") is committed to customer satisfaction. This policy outlines the terms and conditions for refunds and cancellations of our software products and services.
+
+## 2. SOFTWARE SUBSCRIPTION REFUNDS
+
+### 2.1 Monthly Subscriptions
+
+**Refund Window:** 7 days from the date of purchase or renewal
+
+**Eligibility:**
+- First-time purchase refunds: Full refund within 7 days
+- Renewal refunds: Full refund within 7 days of auto-renewal
+- Prorated refunds: Not available after 7-day window
+
+**Process:**
+1. Contact support via support@techcorp.com or live chat
+2. Provide order number and reason for refund
+3. Refund processed within 3-5 business days
+4. Funds returned to original payment method in 5-7 business days
+
+### 2.2 Annual Subscriptions
+
+**Refund Window:** 30 days from the date of purchase
+
+**Eligibility:**
+- Full refund if requested within 30 days
+- No prorated refunds after 30 days
+- Switching to monthly plan available anytime
+
+**Process:**
+1. Submit refund request via account settings or contact support
+2. Account access continues until refund is processed
+3. Export data before refund completion
+4. Refund processed within 5-7 business days
+
+### 2.3 Enterprise Agreements
+
+Enterprise contract refunds are handled on a case-by-case basis according to the terms specified in your Master Service Agreement (MSA). Contact your Account Executive or enterprise-support@techcorp.com.
+
+## 3. EXCEPTIONS
+
+### 3.1 Non-Refundable Items
+
+The following are NOT eligible for refunds:
+- Professional services (implementation, training, consulting)
+- One-time setup fees
+- Third-party add-ons purchased through TechCorp
+- Domain registrations
+- Accounts terminated for Terms of Service violations
+
+### 3.2 Extenuating Circumstances
+
+We may consider exceptions for:
+- Documented medical emergencies
+- Natural disasters affecting access
+- Significant service outages (>72 hours)
+- Billing errors on our part
+
+Contact support with documentation to request an exception.
+
+## 4. CANCELLATION POLICY
+
+### 4.1 How to Cancel
+
+**Self-Service:** Account Settings → Subscription → Cancel Subscription
+
+**Support-Assisted:** Contact support@techcorp.com with subject "Cancellation Request"
+
+### 4.2 What Happens When You Cancel
+
+1. **Immediate effect:** Auto-renewal stopped
+2. **Access continues:** Until end of current billing period
+3. **Data retention:** 30 days after cancellation
+4. **Reactivation:** Available within 30 days with data intact
+
+### 4.3 Data Export
+
+Before cancellation, export your data:
+1. Go to Settings → Data & Privacy → Export Data
+2. Select data types to export
+3. Choose format (JSON, CSV, ZIP archive)
+4. Download within 7 days of export generation
+
+## 5. CHARGEBACKS
+
+### 5.1 Before Filing a Chargeback
+
+Please contact TechCorp Support first. We can often resolve issues faster than the chargeback process. Filing a chargeback without contacting us may result in:
+- Immediate account suspension
+- Loss of data access
+- Additional fees
+
+### 5.2 Disputed Charges
+
+If you don't recognize a charge:
+1. Check for authorized users on your account
+2. Review subscription settings for active add-ons
+3. Contact billing@techcorp.com with charge details
+4. We'll investigate within 48 hours
+
+## 6. CURRENCY AND TAXES
+
+### 6.1 Refund Currency
+Refunds are issued in the original purchase currency.
+
+### 6.2 Tax Handling
+- Applicable taxes are refunded proportionally
+- Tax documentation provided upon request
+
+### 6.3 Exchange Rate Fluctuations
+Refund amounts may differ from original charge due to exchange rate changes. TechCorp is not responsible for these differences.
+
+## 7. SPECIAL PROGRAMS
+
+### 7.1 Free Trial Conversion
+- No charge during trial period
+- Cancel before trial ends to avoid charges
+- First billing occurs on trial expiration date
+
+### 7.2 Promotional Pricing
+- Promotional discounts are applied to initial commitment
+- Refunds calculated on actual amount paid
+- Resubscribing may not be eligible for same promotion
+
+## 8. CONTACT INFORMATION
+
+**Billing Support:**
+- Email: billing@techcorp.com
+- Phone: 1-800-TECHCORP ext. 2
+- Hours: Monday-Friday, 8 AM - 8 PM EST
+
+**Response Times:**
+- Email: Within 24 hours
+- Phone: Typical wait <5 minutes
+- Chat: Available 24/7 via support portal
+
+**Mailing Address:**
+TechCorp Solutions
+Attention: Billing Department
+123 Innovation Drive, Suite 500
+San Francisco, CA 94105
+
+---
+Policy Version: 3.1
+Last Updated: January 1, 2026
+Document ID: POLICY-REFUND-2026
+Approved By: Chief Financial Officer

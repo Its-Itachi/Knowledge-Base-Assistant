@@ -1,0 +1,215 @@
+# TechCorp Customer Support Playbook
+Version 2.0 | Customer Success Team
+
+## SECTION 1: RESPONSE TEMPLATES
+
+### 1.1 Greeting Templates
+
+**Standard Greeting:**
+"Hello [Customer Name], thank you for reaching out to TechCorp Support! My name is [Agent Name], and I'll be happy to assist you today. I can see you're contacting us about [briefly state issue]. Let me help you resolve this."
+
+**Returning Customer:**
+"Welcome back, [Customer Name]! Thank you for being a valued TechCorp customer. I can see you've been with us for [X months/years]. How can I assist you today?"
+
+**Frustrated Customer:**
+"Hello [Customer Name], I sincerely apologize for any frustration you've experienced. I understand how important it is for [product/service] to work seamlessly for you. Let me take ownership of this issue and work with you to find a solution."
+
+### 1.2 Issue Acknowledgment
+
+**Technical Issue:**
+"Thank you for providing those details. I understand you're experiencing [describe issue] with [product/feature]. This is definitely something we can help with. Let me look into this for you right away."
+
+**Billing Issue:**
+"I appreciate you bringing this billing concern to our attention. I can see the charge in question on your account dated [date] for [amount]. Let me review this and explain/resolve this for you."
+
+**Feature Request:**
+"Thank you for sharing that suggestion! Customer feedback is invaluable to us. I'll ensure this is documented and shared with our product team. While I can't guarantee implementation, your input directly influences our roadmap."
+
+### 1.3 Closing Templates
+
+**Issue Resolved:**
+"I'm glad we could resolve this for you today! Is there anything else I can help you with? Before you go, I'd like to mention that you can also find helpful resources at docs.techcorp.com and community.techcorp.com."
+
+**Follow-up Required:**
+"Thank you for your patience. I've escalated this to our [team name] team, and they will contact you within [timeframe] at [email/phone]. Your ticket number is #[number]. Is there anything else I can help clarify in the meantime?"
+
+**Survey Request:**
+"Thank you for contacting TechCorp Support! We value your feedback. You'll receive a brief survey after this conversation – your responses help us improve. Have a great day!"
+
+## SECTION 2: COMMON SCENARIOS
+
+### 2.1 Password Reset
+
+**Scenario:** Customer cannot log in / forgot password
+
+**Script:**
+1. "I can help you reset your password. For security, I'll need to verify your identity."
+2. "Can you confirm the email address associated with your account?"
+3. "Perfect. I'm sending a password reset link to [email]. Please check your inbox and spam folder."
+4. "The link expires in 24 hours. Click it to set a new password."
+5. "If you don't receive it within 5 minutes, let me know and we can try alternative verification."
+
+**If 2FA Locked Out:**
+1. "I see your account has two-factor authentication enabled."
+2. "Do you have access to your backup codes provided during 2FA setup?"
+3. [If no] "I'll need to perform additional identity verification. This requires [proof of identity / answer security questions]."
+4. "Once verified, I can temporarily disable 2FA so you can regain access and set it up again."
+
+### 2.2 Sync Not Working
+
+**Scenario:** Files not syncing between devices
+
+**Script:**
+1. "I understand your files aren't syncing. Let's troubleshoot this together."
+2. "First, let's check the basics:"
+   - "Is the CloudSync icon visible in your system tray/menu bar?"
+   - "What color is it? (Green = synced, Blue = syncing, Red = error)"
+3. "Can you right-click the icon and tell me what status message you see?"
+
+**Common Resolutions:**
+- **Paused:** "Click 'Resume Sync' from the menu."
+- **Offline:** "Let's check your internet connection. Try opening a website."
+- **Error:** "Let's look at the specific error. Go to Settings → Activity to see details."
+- **Storage Full:** "Your account storage is full. You'll need to delete files or upgrade your plan."
+
+4. "If the issue persists, let's try: Settings → Advanced → Restart Sync"
+5. "Still not working? Let's generate a diagnostic report: Help → Generate Diagnostic Report"
+
+### 2.3 Billing Dispute
+
+**Scenario:** Customer disputes a charge
+
+**Script:**
+1. "I understand you have a concern about a charge on your account. I'm here to help clarify this."
+2. "Let me pull up your billing history..."
+3. "I can see: [Read charge details - date, amount, description]"
+
+**If Legitimate Charge:**
+"This charge corresponds to [explain - subscription renewal, overage, etc.]. Here's what I see in your account history: [provide context]. Does this help clarify the charge?"
+
+**If Duplicate Charge:**
+"You're right - I can see a duplicate charge here. I apologize for this error. I'm initiating a refund of $[amount] to your original payment method. Please allow 5-7 business days for it to appear."
+
+**If Unauthorized:**
+"Thank you for reporting this. I'm marking this charge for review and will issue an immediate refund. For your security, I recommend resetting your password. Would you like me to help with that?"
+
+### 2.4 Cancellation Request
+
+**Scenario:** Customer wants to cancel subscription
+
+**Script:**
+1. "I understand you'd like to cancel your subscription. Before I process this, may I ask what's prompting this decision?"
+
+**Retention Offers (if applicable):**
+- "I see you've been a customer for [duration]. I'd hate to see you go. Would a [discount/extended trial/plan upgrade] help address your concerns?"
+- "I can offer [X% off for Y months] if you'd like to continue."
+- "Is there a specific feature or issue that we could address to make CloudSync work better for you?"
+
+2. **If proceeding with cancellation:**
+   "I'll process this cancellation now. Your access will continue until [end of billing period]. You can export your data before then. Would you like instructions for that?"
+
+3. "Your cancellation is confirmed. You'll receive a confirmation email. If you ever want to return, your account and data will be available for 30 days."
+
+### 2.5 Refund Request
+
+**Scenario:** Customer requesting refund
+
+**Refund Policy Guidelines:**
+- Monthly plans: Within 7 days of billing
+- Annual plans: Within 30 days of purchase
+- Pro-rated refunds: Not available after policy period
+
+**Script:**
+1. "I can see your purchase/renewal was on [date]. Let me check our refund policy for your situation."
+
+**Eligible for Refund:**
+"Good news - you're within our refund window. I'll process a full refund of $[amount] now. Please allow 5-7 business days for the funds to appear."
+
+**Not Eligible:**
+"Unfortunately, your purchase date of [date] is outside our [7/30]-day refund policy. However, I can offer:
+- Remaining subscription time if you have unused months
+- Credit toward future purchases
+- A discount on renewal if you'd like to continue"
+
+"I understand this may not be the answer you hoped for. Is there something specific about the service that didn't meet your expectations? I'd like to document this feedback."
+
+## SECTION 3: ESCALATION PROCEDURES
+
+### 3.1 Escalation Criteria
+
+**Escalate to Tier 2 Technical Support:**
+- Issue persists after standard troubleshooting
+- Account-specific technical issues
+- API integration problems
+- Data recovery requests
+
+**Escalate to Tier 3 / Engineering:**
+- Bug confirmed and reproducible
+- Service-wide outages
+- Security vulnerabilities
+- Data integrity issues
+
+**Escalate to Manager:**
+- Customer requests supervisor
+- Compensation > $100
+- Legal threats
+- Media involvement
+- Regulatory complaints
+
+### 3.2 Escalation Process
+
+1. **Document thoroughly:**
+   - Customer account details
+   - Issue description
+   - Steps already taken
+   - Customer's preferred contact method
+
+2. **Set expectations:**
+   "I'm escalating this to our [team name] team who specialize in [area]. They will contact you within [SLA timeframe]. Your case number is #[number]."
+
+3. **Internal handoff:**
+   - Use escalation form in CRM
+   - Tag urgency level (P1-P4)
+   - Include all relevant screenshots/logs
+
+### 3.3 SLA Response Times
+
+| Priority | Description | Response Time |
+|----------|-------------|---------------|
+| P1 - Critical | Service down, data loss | 1 hour |
+| P2 - High | Major feature broken | 4 hours |
+| P3 - Medium | Feature degraded | 24 hours |
+| P4 - Low | General inquiry | 48 hours |
+
+## SECTION 4: DIFFICULT SITUATIONS
+
+### 4.1 Angry Customer Script
+
+1. **Listen actively:** Let them vent without interruption
+2. **Acknowledge:** "I completely understand your frustration. This situation is unacceptable, and I'm sorry you've had this experience."
+3. **Take ownership:** "Let me take personal responsibility for resolving this for you today."
+4. **Solve:** Focus on solutions, not blame
+5. **Follow up:** "I want to make sure this is fully resolved. May I follow up with you in [timeframe]?"
+
+### 4.2 What NOT to Say
+
+- Never: "That's not my department" → Say: "Let me connect you with the right team"
+- Never: "Our policy doesn't allow that" → Say: "Here's what I can do for you"
+- Never: "Calm down" → Say: "I understand this is frustrating"
+- Never: "I don't know" → Say: "Let me find that information for you"
+- Never: "We can't do that" → Say: "Here are your options"
+
+### 4.3 De-escalation Techniques
+
+1. **Use the customer's name** - personalizes the interaction
+2. **Match their energy, then lower** - start empathetic, gradually calm
+3. **Offer choices** - gives them control
+4. **Summarize their concerns** - shows you're listening
+5. **Commit to action** - specific next steps with timeline
+
+---
+Document ID: CS-PLAYBOOK-2026-001
+Version: 2.0
+For: Customer Support Team - Internal Use Only
+Last Updated: January 8, 2026
+Author: Customer Success Leadership
