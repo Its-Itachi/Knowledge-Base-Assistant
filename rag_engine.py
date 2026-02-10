@@ -489,7 +489,7 @@ class KnowledgeBase:
                 original_targets = [t.lower().strip() for t in target_entity if t]
             else:
                 original_targets = [target_entity.lower().strip()]
-            
+            fuzzy_targets = []
             for t in original_targets:
                 fuzzy_match = self.fuzzy_match_entity(t)
                 if fuzzy_match:

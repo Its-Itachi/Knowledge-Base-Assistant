@@ -42,7 +42,11 @@ endobj
 endobj
 7 0 obj
 <<
+<<<<<<< HEAD
 /Author (\(anonymous\)) /CreationDate (D:20260205175836+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20260205175836+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+=======
+/Author (\(anonymous\)) /CreationDate (D:20260206085841+05'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20260206085841+05'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+>>>>>>> 60ed7d1 (Create a better UI and updated code)
   /Subject (\(unspecified\)) /Title (\(anonymous\)) /Trapped /False
 >>
 endobj
@@ -81,7 +85,11 @@ xref
 trailer
 <<
 /ID 
+<<<<<<< HEAD
 [<a63ebe1e17f9494b36b61dd2224d85a2><a63ebe1e17f9494b36b61dd2224d85a2>]
+=======
+[<cd63a28f71be25d8552b325e51ad5604><cd63a28f71be25d8552b325e51ad5604>]
+>>>>>>> 60ed7d1 (Create a better UI and updated code)
 % ReportLab generated PDF document -- digest (opensource)
 
 /Info 7 0 R
