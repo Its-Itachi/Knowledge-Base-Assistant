@@ -1,8 +1,8 @@
-# 🧠 Knowledge Base Assistant
+# Atlas — Knowledge Base Assistant 🧠
 
-An **AI-powered Knowledge Base & Customer Service Copilot** that allows users to upload documents and ask natural-language questions to receive **grounded, source-backed answers**.
+Atlas is an **AI-powered Knowledge Base & Customer Service Copilot** that allows users to upload documents and ask natural-language questions to receive **grounded, source-backed answers**.
 
-The system is built using a **Retrieval-Augmented Generation (RAG)** approach and is optimized for **conversational, ambiguous, and entity-driven queries**.
+The system is built using a **Retrieval-Augmented Generation (RAG)** architecture and is optimized for **conversational, ambiguous, and entity-driven queries**.
 
 ---
 
